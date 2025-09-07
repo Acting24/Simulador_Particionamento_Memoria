@@ -1,0 +1,90 @@
+========================================================================
+🎯 SIMULADOR DE PARTICIONAMENTO DE MEMÓRIA - INSTRUÇÕES RÁPIDAS
+========================================================================
+Semana 5 - Sistemas Computacionais
+Desafio: Particionamento Fixo vs Particionamento Variável
+
+========================================================================
+📁 ESTRUTURA DA PASTA:
+========================================================================
+
+simulador_memoria.c     → Código fonte principal (SOLUÇÃO COMPLETA)
+simulador_memoria.exe   → Executável do simulador interativo
+demonstracao.c          → Código fonte da demonstração
+demonstracao.exe        → Executável da demonstração
+README_simulador.md     → Documentação completa do projeto
+SOLUCAO_COMPLETA.md     → Solução detalhada em Markdown
+Makefile                → Automatização da compilação
+COMO_EXECUTAR.txt       → Este arquivo (instruções rápidas)
+
+========================================================================
+🚀 COMO EXECUTAR (RÁPIDO):
+========================================================================
+
+OPÇÃO 1 - EXECUTÁVEL PRONTO:
+   Duplo clique em: simulador_memoria.exe
+   OU execute no terminal: .\simulador_memoria.exe
+
+OPÇÃO 2 - DEMONSTRAÇÃO DOS RESULTADOS:
+   Duplo clique em: demonstracao.exe
+   OU execute no terminal: .\demonstracao.exe
+
+OPÇÃO 3 - COMPILAR DO ZERO:
+   gcc -o simulador_memoria.exe simulador_memoria.c
+   .\simulador_memoria.exe
+
+========================================================================
+🎮 MENU DO SIMULADOR:
+========================================================================
+
+1. Simular Particionamento Fixo           → Estratégia original
+2. Simular Particionamento Variável       → Desafio resolvido
+3. Comparar Ambas as Estratégias          → ⭐ RECOMENDADO
+4. Mostrar Estado Atual da Memória        → Status das partições
+5. Reinicializar Sistema                  → Reset
+0. Sair                                   → Encerrar
+
+========================================================================
+🎯 RECOMENDAÇÃO PARA PRIMEIRA EXECUÇÃO:
+========================================================================
+
+1. Execute: .\simulador_memoria.exe
+2. Digite: 3 (Comparar Ambas as Estratégias)
+3. Observe os resultados da comparação
+4. Experimente as outras opções do menu
+
+========================================================================
+📊 RESULTADOS ESPERADOS:
+========================================================================
+
+PARTICIONAMENTO FIXO (First Fit):
+✓ P1-P6 alocados com sucesso
+✗ P7-P8 não conseguem ser alocados
+→ Taxa de sucesso: 75% (6/8 processos)
+
+PARTICIONAMENTO VARIÁVEL (Best Fit):
+✓ P1-P8 TODOS alocados com sucesso
+→ Taxa de sucesso: 100% (8/8 processos)
+
+CONCLUSÃO: Particionamento variável é SUPERIOR! 🏆
+
+========================================================================
+📚 DOCUMENTAÇÃO COMPLETA:
+========================================================================
+
+→ README_simulador.md     = Documentação do projeto
+→ SOLUCAO_COMPLETA.md     = Solução detalhada do desafio
+
+========================================================================
+✅ DESAFIO COMPLETAMENTE RESOLVIDO!
+========================================================================
+
+Este simulador demonstra com sucesso:
+• Particionamento fixo (videoaula original)
+• Particionamento variável (desafio)
+• Struct com campo de tamanho ✓
+• Alocação no menor espaço ✓
+• Processos com instrução e tamanho ✓
+• Comparação visual das estratégias ✓
+
+🎉 TODOS OS REQUISITOS DO DESAFIO FORAM ATENDIDOS! 🎉
